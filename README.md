@@ -52,6 +52,9 @@ Let's connect, exchange ideas, and build something extraordinary together.
 
 📩 DipadityaDasPro@gmail.com
 ---
+[![Dipaditya Das on CertDirectory](https://certdirectory.io/badge/dipadityadas.svg?style=card&theme=dark)](https://certdirectory.io/profile/dipadityadas?utm_source=github&utm_medium=readme)
+---
+
 # 🛠 Technology Stack
 
 | Category | Technologies |
@@ -67,7 +70,7 @@ Let's connect, exchange ideas, and build something extraordinary together.
 
 ---
 
-# 🎯 2026 Goals
+# 🎯 2027 Goals
 
 <table>
 
